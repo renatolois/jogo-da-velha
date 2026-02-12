@@ -4,7 +4,7 @@ board = [0 for _ in range(9)]
 N = 0  # None symbol or no victory/draw status code
 X = 1  # X symbol or X victory status code (X)
 C = 2  # Circle symbol or circle victory status code (O)
-D = 3  # Draw code status
+D = 3  # Draw status code
 
 
 def get_symbol(symbol: int) -> None:
