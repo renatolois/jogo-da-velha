@@ -38,11 +38,11 @@ def verify_win() -> int:
     if board[0] == board[4] == board[8] or board[2] == board[4] == board[6]:
         return board[4]
 
-    total_blank_squares = 0
+    total_non_blank_squares = 0
     for i in range(9):
         if board[i] != N:
-            total_blank_squares += 1
-    if total_blank_squares == 9:
+            total_non_blank_squares += 1
+    if total_non_blank_squares == 9:
         return D
 
     return N
